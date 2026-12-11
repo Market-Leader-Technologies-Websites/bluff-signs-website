@@ -332,7 +332,7 @@ contact = f"""    <section class="hero page-hero">
       {img("hero-shop", "The Bluff Signs shop on South Westwood Boulevard", "hero-img", lazy=False)}
       <div class="wrap">
         <span class="eyebrow">Contact us</span>
-        <h1>Stop by, call or write</h1>
+        <h1>Stop by or call</h1>
       </div>
     </section>
     <section>
