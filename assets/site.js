@@ -4,7 +4,7 @@
    visitor's email app with the request pre-written to QUOTE_EMAIL.
    SEND_PARTIAL_LEAD: when an endpoint is set, also send the contact info as soon as
    step 1 is finished, so the lead is captured even if they abandon the form. */
-const QUOTE_ENDPOINT = "";
+const QUOTE_ENDPOINT = "https://api.bookingbutler.ai/api/v1/webhooks/ab2e0d7c-eada-42c6-af4a-a9c60cc90e6f"; // Booking Butler workflow "website_quote_request" in the Bluff Signs organization
 const QUOTE_EMAIL = "thomas.kennedy@marketleadertechnologies.com"; // TESTING ONLY: change back to info@bluffsigns.com before launch
 const SEND_PARTIAL_LEAD = false;
 
