@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a Quote | Bluff Signs</title>
+  <meta name="description" content="Request a free signage quote from Bluff Signs in Poplar Bluff, Missouri.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="Bluff Signs, Premium Sign Solutions" width="182" height="52"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="exterior-signage.html">Exterior Signage</a>
+        <a href="interior-signage.html">Interior Signage</a>
+        <a href="emc.html">EMC</a>
+        <a href="vinyl-wraps-graphics.html">Vinyl Wraps &amp; Graphics</a>
+        <a href="installation-repair.html">Installation &amp; Repair</a>
+        <a href="contact-us.html">Contact Us</a>
+        <a class="btn" href="quote.html">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero page-hero">
+      <img src="assets/img/inst-trucks.jpg" alt="Bluff Signs bucket trucks at an install" class="hero-img">
+      <div class="wrap">
+        <span class="eyebrow">Free quote</span>
+        <h1>Tell us about your project</h1>
+        <p>Three short steps. It takes about two minutes.</p>
+      </div>
+    </section>
+    <section class="paper">
+      <div class="wrap quote-layout">
+        <div class="quote-card">
+          <ol class="progress" aria-label="Quote form progress">
+            <li class="active" aria-current="step"><span>Step 1</span>Your contact info</li>
+            <li><span>Step 2</span>Type of signage</li>
+            <li><span>Step 3</span>Budget &amp; details</li>
+          </ol>
+          <form id="quote-form" novalidate>
+            <fieldset class="step active">
+              <legend>How do we reach you?</legend>
+              <p class="lede">We start here so we can follow up even if you get pulled away.</p>
+              <div class="fields">
+                <div class="field full"><label for="q-business">Business name</label><input type="text" id="q-business" name="business_name" autocomplete="organization" required><span class="error" role="alert"></span></div>
+                <div class="field full"><label for="q-name">Name of contact person</label><input type="text" id="q-name" name="contact_name" autocomplete="name" required><span class="error" role="alert"></span></div>
+                <div class="field"><label for="q-phone">Phone number</label><input type="tel" id="q-phone" name="phone" autocomplete="tel" inputmode="tel" required><span class="error" role="alert"></span></div>
+                <div class="field"><label for="q-email">Email address</label><input type="email" id="q-email" name="email" autocomplete="email" required><span class="error" role="alert"></span></div>
+                <div class="field full"><label for="q-prefer">Best way to reach you <span class="opt">(optional)</span></label>
+                  <select id="q-prefer" name="preferred_contact"><option value="">No preference</option><option>Phone call</option><option>Text message</option><option>Email</option></select></div>
+              </div>
+              <div class="form-nav"><span></span><button type="button" class="btn on-light" data-next>Next: Type of Signage</button></div>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend>What are you looking for?</legend>
+              <p class="lede">Pick everything that applies.</p>
+              <div class="field" id="types-field">
+                <div class="chips">
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-exterior" data-key="exterior" value="Exterior Signage"><span>Exterior Signage</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-interior" data-key="interior" value="Interior Signage"><span>Interior Signage</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-emc" data-key="emc" value="Electronic Message Centers"><span>Electronic Message Centers</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-wraps" data-key="wraps" value="Vehicle Wraps &amp; Graphics"><span>Vehicle Wraps &amp; Graphics</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-window-wall" data-key="window-wall" value="Window &amp; Wall Graphics"><span>Window &amp; Wall Graphics</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-banners" data-key="banners" value="Banners &amp; Temporary Signage"><span>Banners &amp; Temporary Signage</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-ada" data-key="ada" value="Architectural &amp; ADA Signage"><span>Architectural &amp; ADA Signage</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-awnings" data-key="awnings" value="Awnings &amp; Canopies"><span>Awnings &amp; Canopies</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-lighting" data-key="lighting" value="Commercial &amp; Parking Lot Lighting"><span>Commercial &amp; Parking Lot Lighting</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-repair" data-key="repair" value="Sign Repair &amp; Maintenance"><span>Sign Repair &amp; Maintenance</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-decals" data-key="decals" value="Decals &amp; Stickers"><span>Decals &amp; Stickers</span></label>
+              <label class="chip"><input type="checkbox" name="sign_types" id="q-type-unsure" data-key="unsure" value="Not sure yet, I&#x27;d like a recommendation"><span>Not sure yet, I&#x27;d like a recommendation</span></label>
+                </div>
+                <span class="error" role="alert"></span>
+              </div>
+              <div class="form-nav"><button type="button" class="btn outline" data-back>Back</button><button type="button" class="btn on-light" data-next>Next: Budget &amp; Details</button></div>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend>Budget and details</legend>
+              <div class="field" id="budget-field">
+                <span class="label" id="budget-label">What budget do you have in mind?</span>
+                <div class="chips budget" role="radiogroup" aria-labelledby="budget-label">
+              <label class="chip radio"><input type="radio" name="budget" id="q-budget-0" value="Under $500"><span>Under $500</span></label>
+              <label class="chip radio"><input type="radio" name="budget" id="q-budget-1" value="$500 to $1,500"><span>$500 to $1,500</span></label>
+              <label class="chip radio"><input type="radio" name="budget" id="q-budget-2" value="$1,500 to $5,000"><span>$1,500 to $5,000</span></label>
+              <label class="chip radio"><input type="radio" name="budget" id="q-budget-3" value="$5,000 to $15,000"><span>$5,000 to $15,000</span></label>
+              <label class="chip radio"><input type="radio" name="budget" id="q-budget-4" value="$15,000 or more"><span>$15,000 or more</span></label>
+              <label class="chip radio"><input type="radio" name="budget" id="q-budget-5" value="Not sure yet"><span>Not sure yet</span></label>
+                </div>
+                <span class="error" role="alert"></span>
+              </div>
+              <div class="fields">
+                <div class="field"><label for="q-timeline">When do you need it? <span class="opt">(optional)</span></label>
+                  <select id="q-timeline" name="timeline"><option value="">Choose one</option><option>As soon as possible</option><option>Within a month</option><option>In 1 to 3 months</option><option>More than 3 months out</option><option>Just exploring</option></select></div>
+                <div class="field"><label for="q-location">Project city or address <span class="opt">(optional)</span></label><input type="text" id="q-location" name="project_location" autocomplete="off"></div>
+                <div class="field full"><label for="q-artwork">Do you have a logo or artwork? <span class="opt">(optional)</span></label>
+                  <select id="q-artwork" name="artwork"><option value="">Choose one</option><option>Yes, ready to send</option><option>I have a logo but need a sign design</option><option>No, I need design help</option></select></div>
+                <div class="field full"><label for="q-details">Tell us about the project <span class="opt">(optional)</span></label><textarea id="q-details" name="details" maxlength="900" placeholder="Sizes, quantities, where it will go, anything that would help us quote it"></textarea></div>
+              </div>
+              <label class="hp" aria-hidden="true">Leave this field empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+              <div class="form-nav"><button type="button" class="btn outline" data-back>Back</button><button type="submit" class="btn on-light">Send Quote Request</button></div>
+              <p class="error" id="submit-status" role="status"></p>
+              <p class="fine">We only use your information to respond to this request.</p>
+            </fieldset>
+          </form>
+          <div class="done-panel" id="quote-done">
+            <div class="rule"></div>
+            <h2 tabindex="-1" id="done-headline"></h2>
+            <p id="done-note"></p>
+            <div class="summary" id="done-summary"></div>
+            <div class="btn-row"><a class="btn on-light" href="index.html">Back to Home</a></div>
+          </div>
+        </div>
+        <aside class="aside">
+          <div class="aside-box">
+            <h3>Rather talk it through?</h3>
+            <a href="tel:+15737858040">(573) 785-8040</a>
+            <a href="mailto:info@bluffsigns.com">info@bluffsigns.com</a>
+          </div>
+          <div class="aside-box">
+            <h3>What happens next</h3>
+            <ol>
+              <li>We review your request and call or email you back.</li>
+              <li>We may visit the site to measure and take photos.</li>
+              <li>You get a design and a quote to approve before we build.</li>
+            </ol>
+          </div>
+          <img src="assets/img/wrap-advantage.jpg" alt="Car with Bluff Signs fleet graphics" loading="lazy">
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <img src="assets/logo.png" alt="Bluff Signs" width="196" height="56">
+          <p>Custom signage designed, built, installed and serviced from Poplar Bluff, Missouri.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+          <li><a href="exterior-signage.html">Exterior Signage</a></li>
+          <li><a href="interior-signage.html">Interior Signage</a></li>
+          <li><a href="emc.html">EMC</a></li>
+          <li><a href="vinyl-wraps-graphics.html">Vinyl Wraps &amp; Graphics</a></li>
+          <li><a href="installation-repair.html">Installation &amp; Repair</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Bluff+Signs+4005+South+Westwood+Blvd+Poplar+Bluff+MO+63901" target="_blank" rel="noopener">4005 South Westwood Blvd.<br>Poplar Bluff, Missouri 63901</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+15737858040">(573) 785-8040</a></li>
+            <li><a href="mailto:info@bluffsigns.com">info@bluffsigns.com</a></li>
+            <li><a href="https://www.facebook.com/BluffSigns" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/bluffsigns/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@bluffsigns" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">&copy; 2026 Bluff Signs. Member of the Tri-State Sign Association and the International Sign Association.</p>
+    </div>
+  </footer>
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo"><button type="button">Close</button><img alt=""></div>
+  <script src="assets/site.js"></script>
+</body>
+</html>
