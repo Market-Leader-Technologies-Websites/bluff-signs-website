@@ -163,7 +163,7 @@ svc_cards = [
     ("vinyl-wraps-graphics.html", "wrap-ems", "Vinyl Wraps & Graphics", "Vehicle, boat and trailer wraps, window graphics and wall murals."),
     ("interior-signage.html", "int-robertson", "Interior Signage", "Lobby signs, wayfinding and branded spaces."),
     ("emc.html", "emc-dexter", "Electronic Message Centers", "LED displays you can update from anywhere."),
-    ("installation-repair.html", "inst-mcdonalds", "Installation & Repair", "Crane and bucket truck crews for installs, service and lighting."),
+    ("installation-repair.html", "inst-prestige", "Installation & Repair", "Crane and bucket truck crews for installs, service and lighting."),
 ]
 cards = "\n".join(
     f"""        <a class="svc" href="{h}">
@@ -257,9 +257,9 @@ pages["exterior-signage.html"] = service_page(
             <li><strong>Awning signs</strong> &ndash; integrated into or mounted on awnings for added visibility</li>
           </ul>""",
     "ext-southern-bank", "Channel letters on the brick front of a bank branch",
-    [("ext-wendys", "Channel letters"), ("ext-pbrmc", "Directional sign"), ("ext-oakdale", "Monument sign"),
-     ("ext-myrtles", "Pole sign"), ("ext-ozark-plaza", "Multi-tenant pylon"), ("ext-scooters", "Awnings and wall sign"),
-     ("ext-parc", "Cabinet sign"), ("ext-plaza-tire", "Pole sign"), ("ext-fm-billboard", "Billboard"),
+    [("ext-hillcrest", "Channel letters"), ("ext-pbrmc", "Directional sign"), ("ext-oakdale", "Monument sign"),
+     ("ext-myrtles", "Pole sign"), ("ext-ozark-plaza", "Multi-tenant pylon"), ("ext-awning", "Awning"),
+     ("ext-parc", "Cabinet sign"), ("ext-lemonade", "Illuminated channel letters"), ("ext-fm-billboard", "Billboard"),
      ("ext-covenant", "Pole sign"), ("ext-sterling", "Building signage"), ("ext-southern-bank", "Channel letters")],
     "exterior", "Wall-mounted, freestanding and awning signs that identify your business and bring people in.",
 )
@@ -310,7 +310,7 @@ pages["vinyl-wraps-graphics.html"] = service_page(
     "wrap-boat", "Boat with a blue and black vinyl wrap on a trailer",
     [("wrap-advantage", "Fleet graphics"), ("wrap-shaved-ice", "Food trailer wrap"), ("win-flowers", "Storefront window graphics"),
      ("wrap-camaro", "Color change wrap"), ("school-owensville", "School window wrap"), ("wrap-semi", "Semi trailer wrap"),
-     ("win-sugar-rush", "Storefront window graphics"), ("wrap-sparklight", "Fleet graphics"), ("school-clarkton", "School window wraps"),
+     ("win-sugar-rush", "Storefront window graphics"), ("wrap-church-van", "Vehicle lettering"), ("school-clarkton", "School window wraps"),
      ("win-lacys", "Window perf"), ("school-highland", "Entry door graphics"), ("wrap-boat", "Boat wrap")],
     "wraps", "Vehicle, boat and trailer wraps, cut vinyl graphics, window graphics and wall murals.",
 )
@@ -322,9 +322,9 @@ pages["installation-repair.html"] = service_page(
     "<p>We provide installation services for a wide range of sign types, including illuminated signs, monument signs, pylon signs, channel letters, and large-format banners. We work closely with our clients to ensure precise placement, secure mounting, and adherence to all local regulations and safety standards.</p>",
     """<p>In addition to installation, Bluff Signs offers prompt and effective repair services to keep your signage in optimal condition. We understand that damaged or malfunctioning signs can detract from your business image, and our technicians are equipped to diagnose and repair various issues.</p>
           <p>We also specialize in comprehensive lighting solutions, encompassing both expert installation and reliable repair services. Our skilled technicians are adept at handling a wide array of lighting projects, from new system setups to troubleshooting and restoring existing fixtures.</p>""",
-    "inst-mcdonalds", "Bluff Signs crane beside a lit restaurant pole sign at night",
-    [("inst-trucks", "Channel letter install"), ("inst-lighting", "Parking lot lighting"), ("inst-prestige", "Storefront sign install"),
-     ("inst-stadium", "Stadium banner install"), ("inst-champions", "Crane install"), ("inst-mcdonalds", "Night service call")],
+    "inst-prestige", "Bluff Signs crane truck parked in front of a salon during a storefront sign install",
+    [("inst-trucks", "Channel letter install"), ("emc-bollinger", "Message center install"), ("inst-prestige", "Storefront sign install"),
+     ("inst-stadium", "Stadium banner install"), ("inst-champions", "Crane install"), ("emc-library", "Message center service")],
     "repair", "Sign installation, sign repair and commercial lighting service by experienced crane and bucket truck crews.",
 )
 
