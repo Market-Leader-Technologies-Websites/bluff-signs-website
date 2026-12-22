@@ -123,9 +123,9 @@ def cta(type_key=None, heading="Ready to talk about your sign?", text="Tell us w
     </section>"""
 
 
-def service_page(filename, title, eyebrow, h1, hero, hero_alt, intro, body_html, side, side_alt, gal, type_key, desc):
+def service_page(filename, title, eyebrow, h1, hero, hero_alt, intro, body_html, side, side_alt, gal, type_key, desc, hero_cls="hero-img"):
     body = f"""    <section class="hero page-hero">
-      {img(hero, hero_alt, "hero-img", lazy=False)}
+      {img(hero, hero_alt, hero_cls, lazy=False)}
       <div class="wrap">
         <span class="eyebrow">{eyebrow}</span>
         <h1>{h1}</h1>
@@ -296,6 +296,7 @@ pages["emc.html"] = service_page(
     [("emc-ozark-acres", "Pylon with message center"), ("emc-bollinger", "Full color display"), ("emc-bloomfield", "City hall display"),
      ("emc-library", "Library message center"), ("emc-dexter", "Welcome center monument"), ("emc-dexter-close", "LED display")],
     "emc", "LED electronic message centers for advertising, information and public communication, updated remotely.",
+    hero_cls="hero-img hero-right",
 )
 
 # ---------------- Vinyl ----------------
@@ -361,7 +362,7 @@ SIGN_TYPES = [
     ("exterior", "Exterior Signage"),
     ("interior", "Interior Signage"),
     ("emc", "Electronic Message Centers"),
-    ("wraps", "Vehicle Wraps & Graphics"),
+    ("wraps", "Wraps & Graphics"),
     ("window-wall", "Window & Wall Graphics"),
     ("banners", "Banners & Temporary Signage"),
     ("ada", "Architectural & ADA Signage"),
@@ -468,7 +469,6 @@ quote = f"""    <section class="hero page-hero">
               <li>You get a design and a quote to approve before we build.</li>
             </ol>
           </div>
-          {img("wrap-advantage", "Car with Bluff Signs fleet graphics")}
         </aside>
       </div>
     </section>"""
